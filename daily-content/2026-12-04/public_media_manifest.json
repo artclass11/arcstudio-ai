@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "brand": "ARCSTUDIO91",
+  "date": "2026-12-04",
+  "repository": "artclass11/arcstudio-ai",
+  "release_tag": "arcstudio91-daily-2026-12-04",
+  "status": "PUBLIC_ASSETS_VERIFIED",
+  "disclosure": "माहिती व शैक्षणिक संदर्भासाठी. फोटो Wikimedia Commons/Openverse वरील परवानाधारक संदर्भचित्रे आहेत; ते ARCSTUDIO91 चे पूर्ण झालेले प्रकल्प नाहीत.",
+  "visual_method": "Wikimedia Commons/Openverse openly licensed reference photographs with original Marathi editorial layout and animated camera movement.",
+  "stories": [
+    {
+      "story_id": "story-01",
+      "headline_mr": "वैशिष्ट्य जपा. मूळ समस्या सोडवा.",
+      "status": "TECHNICAL_QC_PASSED_AUTO_PUBLISH_ELIGIBLE",
+      "asset_name": "reel-story-01.mp4",
+      "video_url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-04/reel-story-01.mp4",
+      "sha256": "49049f21bc3174e86cd75521c219cb42669c2e4c904f3cb81ce5727885968134",
+      "caption": "वैशिष्ट्य जपा. मूळ समस्या सोडवा. — विद्यमान बांधकाम जपत पाणी आणि आरामाच्या समस्या सोडवणारे गेस्टहाऊस नूतनीकरण. ऊर्जा-जास्त वापरणाऱ्या प्रणाली आधी सावली आणि वायुवीजन सुधारा. रचना निवडताना देखभाल, सुरक्षितता आणि स्थानिक परिस्थिती विसरू नका. चित्रे ही स्रोत-श्रेयांसह वापरलेली परवानाधारक संदर्भचित्रे आहेत; ती ARCSTUDIO91 चे पूर्ण झालेले प्रकल्प नाहीत. तुमच्या मते या कल्पनेत सर्वात महत्त्वाचा भाग कोणता?\n\nमाहिती व शैक्षणिक संदर्भासाठी. फोटो Wikimedia Commons/Openverse वरील परवानाधारक संदर्भचित्रे आहेत; ते ARCSTUDIO91 चे पूर्ण झालेले प्रकल्प नाहीत.\n\nदृश्य श्रेय / परवाने:\n1. ell brown — CC BY 2.0 — https://www.flickr.com/photos/39415781@N06/9304011302\n2. PAUL (Van de Velde) -Fotografie — CC BY 2.0 — https://www.flickr.com/photos/93438832@N04/14975145236\n3. Aussie~mobs — Public Domain Mark 1.0 — https://www.flickr.com/photos/70994841@N07/33573351722\n4. dalecruse — CC BY 2.0 — https://www.flickr.com/photos/91873384@N04/54583729828\n\n#ARCSTUDIO91 #MarathiArchitecture #ArchitectureDesign #ClimateResponsiveDesign",
+      "thumbnail_offset_ms": 1000
+    },
+    {
+      "story_id": "story-02",
+      "headline_mr": "वाटेला सावली द्या",
+      "status": "TECHNICAL_QC_PASSED_AUTO_PUBLISH_ELIGIBLE",
+      "asset_name": "reel-story-02.mp4",
+      "video_url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-04/reel-story-02.mp4",
+      "sha256": "f94262e46129b81b29f363fb2b2e0bb54088dbd7b823e53a18322ac0f9fcec7c",
+      "caption": "वाटेला सावली द्या — इमारतींमधील चालण्याचा मार्ग सावलीत आणि सोयीचा ठेवण्याची कल्पना. महत्त्वाच्या जागा सलग सावलीच्या मार्गाने जोडा. रचना निवडताना देखभाल, सुरक्षितता आणि स्थानिक परिस्थिती विसरू नका. चित्रे ही स्रोत-श्रेयांसह वापरलेली परवानाधारक संदर्भचित्रे आहेत; ती ARCSTUDIO91 चे पूर्ण झालेले प्रकल्प नाहीत. तुमच्या मते या कल्पनेत सर्वात महत्त्वाचा भाग कोणता?\n\nमाहिती व शैक्षणिक संदर्भासाठी. फोटो Wikimedia Commons/Openverse वरील परवानाधारक संदर्भचित्रे आहेत; ते ARCSTUDIO91 चे पूर्ण झालेले प्रकल्प नाहीत.\n\nदृश्य श्रेय / परवाने:\n1. Grand Canyon NPS — CC BY 2.0 — https://www.flickr.com/photos/50693818@N08/8540250900\n2. jikatu — CC BY-SA 2.0 — https://www.flickr.com/photos/7221539@N06/18567081061\n3. sagesolar — CC BY 2.0 — https://www.flickr.com/photos/62356799@N06/32768751612\n4. jikatu — CC BY-SA 2.0 — https://www.flickr.com/photos/7221539@N06/18378336469\n\n#ARCSTUDIO91 #MarathiArchitecture #ArchitectureDesign #ClimateResponsiveDesign",
+      "thumbnail_offset_ms": 1000
+    }
+  ],
+  "carousel": {
+    "caption": "वैशिष्ट्य जपा. मूळ समस्या सोडवा. — विद्यमान बांधकाम जपत पाणी आणि आरामाच्या समस्या सोडवणारे गेस्टहाऊस नूतनीकरण. ऊर्जा-जास्त वापरणाऱ्या प्रणाली आधी सावली आणि वायुवीजन सुधारा. रचना निवडताना देखभाल, सुरक्षितता आणि स्थानिक परिस्थिती विसरू नका. चित्रे ही स्रोत-श्रेयांसह वापरलेली परवानाधारक संदर्भचित्रे आहेत; ती ARCSTUDIO91 चे पूर्ण झालेले प्रकल्प नाहीत. तुमच्या मते या कल्पनेत सर्वात महत्त्वाचा भाग कोणता?\n\nमाहिती व शैक्षणिक संदर्भासाठी. फोटो Wikimedia Commons/Openverse वरील परवानाधारक संदर्भचित्रे आहेत; ते ARCSTUDIO91 चे पूर्ण झालेले प्रकल्प नाहीत.\n\nदृश्य श्रेय / परवाने:\n1. ell brown — CC BY 2.0 — https://www.flickr.com/photos/39415781@N06/9304011302\n2. PAUL (Van de Velde) -Fotografie — CC BY 2.0 — https://www.flickr.com/photos/93438832@N04/14975145236\n3. Aussie~mobs — Public Domain Mark 1.0 — https://www.flickr.com/photos/70994841@N07/33573351722\n4. dalecruse — CC BY 2.0 — https://www.flickr.com/photos/91873384@N04/54583729828\n\n#ARCSTUDIO91 #MarathiArchitecture #ArchitectureDesign #ClimateResponsiveDesign",
+    "images": [
+      {
+        "asset_name": "carousel-01.jpg",
+        "url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-04/carousel-01.jpg",
+        "sha256": "beaf07c250f98fc7ece1fb707a3734f8bef96c5a877de51fbc4786ad425ac40f"
+      },
+      {
+        "asset_name": "carousel-02.jpg",
+        "url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-04/carousel-02.jpg",
+        "sha256": "d8d90c0d8c4cf3fc56b21a26473275fa5e6edbe98bbf669e8e607da2216ca6d5"
+      },
+      {
+        "asset_name": "carousel-03.jpg",
+        "url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-04/carousel-03.jpg",
+        "sha256": "eda984e1fec0a34169e6620934b9f806579a1af29ece648c36e944f8f6ce2358"
+      },
+      {
+        "asset_name": "carousel-04.jpg",
+        "url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-04/carousel-04.jpg",
+        "sha256": "137a101324b548cb22f28d79f0c9139a3f84b64538bb6d32c4a3cb99cdaa75d4"
+      }
+    ]
+  }
+}

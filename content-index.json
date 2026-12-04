@@ -138,5 +138,13 @@
       "buffer_status": "not_submitted",
       "reason": "The 2026-11-08 ARCSTUDIO91 source-task run failed. No final Reel MP4 or exact-hash DOCS human approval record was available; no Buffer post was created."
     }
+  ],
+  "daily_packages": [
+    {
+      "date": "2026-12-04",
+      "release_tag": "arcstudio91-daily-2026-12-04",
+      "manifest": "daily-content/2026-12-04/public_media_manifest.json",
+      "status": "PUBLIC_ASSETS_VERIFIED"
+    }
   ]
 }
