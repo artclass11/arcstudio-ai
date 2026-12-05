@@ -141,6 +141,12 @@
   ],
   "daily_packages": [
     {
+      "date": "2026-12-05",
+      "release_tag": "arcstudio91-daily-2026-12-05",
+      "manifest": "daily-content/2026-12-05/public_media_manifest.json",
+      "status": "PUBLIC_ASSETS_VERIFIED"
+    },
+    {
       "date": "2026-12-04",
       "release_tag": "arcstudio91-daily-2026-12-04",
       "manifest": "daily-content/2026-12-04/public_media_manifest.json",
