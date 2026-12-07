@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "brand": "ARCSTUDIO91",
+  "date": "2026-12-07",
+  "repository": "artclass11/arcstudio-ai",
+  "release_tag": "arcstudio91-daily-2026-12-07",
+  "status": "PUBLIC_ASSETS_VERIFIED",
+  "disclosure": "माहिती व शैक्षणिक संदर्भासाठी. फोटो Wikimedia Commons/Openverse वरील परवानाधारक संदर्भचित्रे आहेत; ते ARCSTUDIO91 चे पूर्ण झालेले प्रकल्प नाहीत.",
+  "visual_method": "HyperFrames HTML/GSAP motion design with openly licensed Wikimedia Commons/Openverse references or disclosed original architectural concept diagrams.",
+  "stories": [
+    {
+      "story_id": "story-01",
+      "headline_mr": "एक छप्पर. अनेक उपयोग — तुमच्या जागेत काय तपासाल?",
+      "status": "TECHNICAL_QC_PASSED_AUTO_PUBLISH_ELIGIBLE",
+      "asset_name": "reel-story-01.mp4",
+      "video_url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-07/reel-story-01.mp4",
+      "sha256": "39805375ed4637f030ebb0d1d1e5e619c8f33903e769f69be463ced12d812387",
+      "caption": "एक छप्पर. अनेक उपयोग — तुमच्या जागेत काय तपासाल?\nदैनंदिन वापर आणि सामुदायिक कार्यक्रमांसाठी सोपे आच्छादित मंडप. सावली, हवा आणि बदलता आसन-वापर यांना प्राधान्य द्या. सहज पोहोचून बदलता येणारे छताचे घटक निवडा. साहित्य निवडताना स्थानिक संरचनात्मक साहित्य आणि हवामानाला अनुरूप छत प्रणाली यांचाही विचार करा. प्रत्यक्ष जागा, हवामान आणि रोजचा वापर पाहून निर्णय घ्या. तुमच्या मते येथे सर्वात आधी काय तपासाल?\n\nमाहिती व शैक्षणिक संदर्भासाठी. फोटो Wikimedia Commons/Openverse वरील परवानाधारक संदर्भचित्रे आहेत; ते ARCSTUDIO91 चे पूर्ण झालेले प्रकल्प नाहीत.\n\nदृश्य श्रेय / परवाने:\n1. Dominic's pics — CC BY 2.0 — https://www.flickr.com/photos/64097751@N00/13476494524\n2. dalbera — CC BY 2.0 — https://www.flickr.com/photos/72746018@N00/7789266792\n3. Balmain & Glebe Heritage — CC BY 2.0 — https://www.flickr.com/photos/69965207@N03/6492327343\n4. dalbera — CC BY 2.0 — https://www.flickr.com/photos/72746018@N00/7789261260\n\n#ARCSTUDIO91 #MarathiArchitecture #ArchitectureDesign #ClimateResponsiveDesign",
+      "thumbnail_offset_ms": 1000
+    },
+    {
+      "story_id": "story-02",
+      "headline_mr": "कामाच्या प्रवाहानुसार आराखडा — तुमच्या जागेत काय तपासाल?",
+      "status": "TECHNICAL_QC_PASSED_AUTO_PUBLISH_ELIGIBLE",
+      "asset_name": "reel-story-02.mp4",
+      "video_url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-07/reel-story-02.mp4",
+      "sha256": "41e0de70e5a7f9045171e1aeb6bc0c9a10f98c3925cec354120ea6f908650ce3",
+      "caption": "कामाच्या प्रवाहानुसार आराखडा — तुमच्या जागेत काय तपासाल?\nसाहित्याची हालचाल, नैसर्गिक प्रकाश आणि सुरक्षित बाहेर पडण्याचे मार्ग ठरवणारी कार्यशाळा. काम जिथे होते तिथेच योग्य प्रकाश नियोजित करा. उपकरणांची मोकळीक, देखभाल प्रवेश आणि बाहेर पडण्याचे मार्ग अडवू नका. साहित्य निवडताना धक्का सहन करणारा स्वच्छ करता येणारा मजला आणि दुरुस्त करता येणारे भिंत-संरक्षण यांचाही विचार करा. प्रत्यक्ष जागा, हवामान आणि रोजचा वापर पाहून निर्णय घ्या. तुमच्या मते येथे सर्वात आधी काय तपासाल?\n\nमाहिती व शैक्षणिक संदर्भासाठी. फोटो Wikimedia Commons/Openverse वरील परवानाधारक संदर्भचित्रे आहेत; ते ARCSTUDIO91 चे पूर्ण झालेले प्रकल्प नाहीत.\n\nदृश्य श्रेय / परवाने:\n1. thegetty — CC0 1.0 — https://www.rawpixel.com/image/14325358/lower-ganges-canal-interior-workshop-narora-woodcroft\n2. museumofnewzealand — CC0 1.0 — https://www.rawpixel.com/image/13030274/addington-railway-workshops-christchurch-02-may-1898-francis-dutch\n3. lacma — CC0 1.0 — https://www.rawpixel.com/image/9323531/casket-workshop-baldassare-degli-embriachi\n4. museumofnewzealand — CC0 1.0 — https://www.rawpixel.com/image/9934172/addington-railway-workshops-christchurch-02-may-1898-francis-dutch\n\n#ARCSTUDIO91 #MarathiArchitecture #ArchitectureDesign #ClimateResponsiveDesign",
+      "thumbnail_offset_ms": 1000
+    },
+    {
+      "story_id": "story-03",
+      "headline_mr": "हवेला वाट द्या — तुमच्या जागेत काय तपासाल?",
+      "status": "TECHNICAL_QC_PASSED_AUTO_PUBLISH_ELIGIBLE",
+      "asset_name": "reel-story-03.mp4",
+      "video_url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-07/reel-story-03.mp4",
+      "sha256": "34b2540b8a739cae2f5581de429fa27fae2dc348c0cd622eafd7968d15fc5eb9",
+      "caption": "हवेला वाट द्या — तुमच्या जागेत काय तपासाल?\nनैसर्गिक वायुवीजन आणि सावलीची प्रतीक्षा-जागा असलेले छोटे कॅफे. खोलीतून हवा वाहील अशा ठिकाणी खिडक्या ठेवा. स्पर्श आणि पावसाचा संपर्क असलेल्या भागात सहज स्वच्छ होणारे फिनिश वापरा. साहित्य निवडताना स्थानिक बांधकाम साहित्य आणि न घसरणारा, सहज स्वच्छ होणारा मजला यांचाही विचार करा. प्रत्यक्ष जागा, हवामान आणि रोजचा वापर पाहून निर्णय घ्या. तुमच्या मते येथे सर्वात आधी काय तपासाल?\n\nमाहिती व शैक्षणिक संदर्भासाठी. फोटो Wikimedia Commons/Openverse वरील परवानाधारक संदर्भचित्रे आहेत; ते ARCSTUDIO91 चे पूर्ण झालेले प्रकल्प नाहीत.\n\nदृश्य श्रेय / परवाने:\n1. infomatique — CC BY-SA 2.0 — https://www.flickr.com/photos/80824546@N00/3437053379\n2. infomatique — CC BY-SA 2.0 — https://www.flickr.com/photos/80824546@N00/3436058164\n3. Kwadwo Kwarte — CC BY 2.0 — https://www.flickr.com/photos/9303098@N02/2242655538\n4. infomatique — CC BY-SA 2.0 — https://www.flickr.com/photos/80824546@N00/3437057225\n\n#ARCSTUDIO91 #MarathiArchitecture #ArchitectureDesign #ClimateResponsiveDesign",
+      "thumbnail_offset_ms": 1000
+    }
+  ],
+  "carousel": {
+    "caption": "एक छप्पर. अनेक उपयोग — तुमच्या जागेत काय तपासाल?\nदैनंदिन वापर आणि सामुदायिक कार्यक्रमांसाठी सोपे आच्छादित मंडप. सावली, हवा आणि बदलता आसन-वापर यांना प्राधान्य द्या. सहज पोहोचून बदलता येणारे छताचे घटक निवडा. साहित्य निवडताना स्थानिक संरचनात्मक साहित्य आणि हवामानाला अनुरूप छत प्रणाली यांचाही विचार करा. प्रत्यक्ष जागा, हवामान आणि रोजचा वापर पाहून निर्णय घ्या. तुमच्या मते येथे सर्वात आधी काय तपासाल?\n\nमाहिती व शैक्षणिक संदर्भासाठी. फोटो Wikimedia Commons/Openverse वरील परवानाधारक संदर्भचित्रे आहेत; ते ARCSTUDIO91 चे पूर्ण झालेले प्रकल्प नाहीत.\n\nदृश्य श्रेय / परवाने:\n1. Dominic's pics — CC BY 2.0 — https://www.flickr.com/photos/64097751@N00/13476494524\n2. dalbera — CC BY 2.0 — https://www.flickr.com/photos/72746018@N00/7789266792\n3. Balmain & Glebe Heritage — CC BY 2.0 — https://www.flickr.com/photos/69965207@N03/6492327343\n4. dalbera — CC BY 2.0 — https://www.flickr.com/photos/72746018@N00/7789261260\n\n#ARCSTUDIO91 #MarathiArchitecture #ArchitectureDesign #ClimateResponsiveDesign",
+    "images": [
+      {
+        "asset_name": "carousel-01.jpg",
+        "url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-07/carousel-01.jpg",
+        "sha256": "387cf08beba2a0e336a38c1e93b9b04f79dd3c1d9b01c88d97bd5e0e68f32dd0"
+      },
+      {
+        "asset_name": "carousel-02.jpg",
+        "url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-07/carousel-02.jpg",
+        "sha256": "2657cc38c41b606711dde68a9e431c61022750b3047ee8ecde3a524ff0363ffe"
+      },
+      {
+        "asset_name": "carousel-03.jpg",
+        "url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-07/carousel-03.jpg",
+        "sha256": "3c23e03db637b5402dc9386482f868ac7d5a61a3f035f2e3896f77880085535c"
+      },
+      {
+        "asset_name": "carousel-04.jpg",
+        "url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-07/carousel-04.jpg",
+        "sha256": "4ef7c763f9fc0c480296ae256c5e6b9b5258a99306df478484e8252d56d0d89a"
+      }
+    ]
+  }
+}
