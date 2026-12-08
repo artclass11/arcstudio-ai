@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "brand": "ARCSTUDIO91",
+  "date": "2026-12-08",
+  "repository": "artclass11/arcstudio-ai",
+  "release_tag": "arcstudio91-daily-2026-12-08",
+  "status": "PUBLIC_ASSETS_VERIFIED",
+  "disclosure": "माहिती व शैक्षणिक संदर्भासाठी. फोटो Wikimedia Commons/Openverse वरील परवानाधारक संदर्भचित्रे आहेत; ते ARCSTUDIO91 चे पूर्ण झालेले प्रकल्प नाहीत.",
+  "visual_method": "HyperFrames HTML/GSAP motion design with openly licensed Wikimedia Commons/Openverse references or disclosed original architectural concept diagrams.",
+  "stories": [
+    {
+      "story_id": "story-01",
+      "headline_mr": "घर आणि धबधबा एकत्र कसे आले?",
+      "status": "TECHNICAL_QC_PASSED_AUTO_PUBLISH_ELIGIBLE",
+      "asset_name": "reel-story-01.mp4",
+      "video_url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-08/reel-story-01.mp4",
+      "sha256": "dc68502abb75de6a21d49ed32b30178751bd92891fca6f252f1a1a02b0ea5882",
+      "caption": "Pennsylvania मधील Fallingwater घर ओढ्यावर पुढे आलेल्या टेरेस आणि स्थानिक दगडामुळे परिसराशी घट्ट जोडलेले दिसते. घरात निसर्गाशी असा संबंध आवडेल का?\n\nप्रकल्प-संदर्भ: https://franklloydwright.org/site/fallingwater/\n\nया व्हिडिओतील दृश्ये Fallingwater च्या वर्णनावर आधारित ARCSTUDIO91 केस-स्टडी स्कीमॅटिक्स आहेत. ती प्रत्यक्ष प्रकल्पाची छायाचित्रे किंवा बांधकाम आराखडे नाहीत.\n\nदृश्य श्रेय / परवाने:\n1. ARCSTUDIO91 — Original ARCSTUDIO91 educational schematic — https://franklloydwright.org/site/fallingwater/ | Original schematic, not an actual project photograph or construction drawing\n2. ARCSTUDIO91 — Original ARCSTUDIO91 educational schematic — https://franklloydwright.org/site/fallingwater/ | Original schematic, not an actual project photograph or construction drawing\n3. ARCSTUDIO91 — Original ARCSTUDIO91 educational schematic — https://franklloydwright.org/site/fallingwater/ | Original schematic, not an actual project photograph or construction drawing\n4. ARCSTUDIO91 — Original ARCSTUDIO91 educational schematic — https://franklloydwright.org/site/fallingwater/ | Original schematic, not an actual project photograph or construction drawing\n\n#ARCSTUDIO91 #MarathiArchitecture #ArchitectureDesign #ClimateResponsiveDesign",
+      "thumbnail_offset_ms": 1000
+    },
+    {
+      "story_id": "story-02",
+      "headline_mr": "छतावर पावसाचं पाणी साचू नये, तर काय आधी ठरवाल?",
+      "status": "TECHNICAL_QC_PASSED_AUTO_PUBLISH_ELIGIBLE",
+      "asset_name": "reel-story-02.mp4",
+      "video_url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-08/reel-story-02.mp4",
+      "sha256": "afe169923eff56038c73c151f298eb42e65ddfdf72a637eeb1112fd42b5ee23a",
+      "caption": "छतावर पावसाचं पाणी साचू नये, तर काय आधी ठरवाल?\nफिनिश निवडण्याआधीच पावसाच्या पाण्याचा मार्ग ठरवलेले छतावरील घर. उघड्या खोल्यांना सावली द्या आणि छतावरील उघड्या जागांचे संरक्षण करा. ड्रेनेज दिसेल, सहज पोहोचता येईल आणि स्वच्छ करता येईल असे ठेवा. साहित्य निवडताना हवामानाला अनुरूप छताचा फिनिश आणि सहज तपासता येणारे ड्रेन आउटलेट्स यांचाही विचार करा. तुमच्या मते आधी कोणता बदल कराल?\n\nया व्हिडिओमध्ये मूळ संकल्पनात्मक आकृत्या आणि परवानाधारक संदर्भ छायाचित्रे एकत्र वापरली आहेत. ही दृश्ये शैक्षणिक अभ्यासासाठी आहेत; ती ARCSTUDIO91 चे पूर्ण झालेले प्रकल्प किंवा बांधकाम आराखडे नाहीत.\n\nदृश्य श्रेय / परवाने:\n1. Creator not listed — CC0 1.0 — https://www.rawpixel.com/image/3290223/free-photo-image-apartment-building-architecture-asphalt\n2. Tim Evanson — CC BY-SA 2.0 — https://www.flickr.com/photos/23165290@N00/8689989554\n3. Tim1965 — CC BY-SA 3.0 — https://commons.wikimedia.org/w/index.php?curid=16170242\n4. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n\n#ARCSTUDIO91 #MarathiArchitecture #ArchitectureDesign #ClimateResponsiveDesign",
+      "thumbnail_offset_ms": 1000
+    },
+    {
+      "story_id": "story-03",
+      "headline_mr": "प्रकाश हवा, झगमगाट नको — हे अधिक सोयीचं कसं करता येईल?",
+      "status": "TECHNICAL_QC_PASSED_AUTO_PUBLISH_ELIGIBLE",
+      "asset_name": "reel-story-03.mp4",
+      "video_url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-08/reel-story-03.mp4",
+      "sha256": "8ac33dd491df82be8d19d91956f378a2f1b7948b0c5f91bea6f7370d1665f6ce",
+      "caption": "प्रकाश हवा, झगमगाट नको — हे अधिक सोयीचं कसं करता येईल?\nउपयोगी नैसर्गिक प्रकाश मिळेल पण डोळ्यांसमोर झगमगाट येणार नाही अशी कामाची किंवा अभ्यासाची जागा. खिडकीची दिशा, सावली आणि टेबलची जागा एकत्र तपासा. प्रत्येक परिस्थितीसाठी एकच स्थिर उपाय न ठेवता समायोजित व देखभाल करता येणारी सावली वापरा. साहित्य निवडताना समायोजित करता येणारी सावली आणि कमी झगमगाटाचे कामाचे दिवे यांचाही विचार करा. तुमच्या मते आधी कोणता बदल कराल?\n\nही दृश्ये ARCSTUDIO91 workflow ने तयार केलेली मूळ संकल्पनात्मक वास्तु-आकृत्या आहेत. त्या शैक्षणिक कल्पना स्पष्ट करण्यासाठी आहेत; पूर्ण झालेले प्रकल्प किंवा बांधकाम आराखडे नाहीत.\n\nदृश्य श्रेय / परवाने:\n1. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n2. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n3. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n4. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n\n#ARCSTUDIO91 #MarathiArchitecture #ArchitectureDesign #ClimateResponsiveDesign",
+      "thumbnail_offset_ms": 1000
+    },
+    {
+      "story_id": "story-04",
+      "headline_mr": "हा भाग बदलता येतो का — हे अधिक सोयीचं कसं करता येईल?",
+      "status": "TECHNICAL_QC_PASSED_AUTO_PUBLISH_ELIGIBLE",
+      "asset_name": "reel-story-04.mp4",
+      "video_url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-08/reel-story-04.mp4",
+      "sha256": "62932883096a87128a851aede47520d44f91a55d4f850226e4469c2321dd7336",
+      "caption": "हा भाग बदलता येतो का — हे अधिक सोयीचं कसं करता येईल?\nदिसण्याबरोबर दुरुस्तीची सोय आणि स्थानिक उपलब्धता महत्त्वाची मानणारा साहित्य-निवड अभ्यास. जागेचा प्रत्यक्ष वापर आणि स्वच्छतेची पद्धत लक्षात घेऊन फिनिश निवडा. स्पष्ट तांत्रिक माहिती आणि प्रत्यक्ष बदलता येणारे घटक प्राधान्याने निवडा. साहित्य निवडताना दुरुस्त करता येणारी फिनिश प्रणाली आणि स्थानिकरीत्या उपलब्ध सुसंगत साहित्य यांचाही विचार करा. तुमच्या मते आधी कोणता बदल कराल?\n\nही दृश्ये ARCSTUDIO91 workflow ने तयार केलेली मूळ संकल्पनात्मक वास्तु-आकृत्या आहेत. त्या शैक्षणिक कल्पना स्पष्ट करण्यासाठी आहेत; पूर्ण झालेले प्रकल्प किंवा बांधकाम आराखडे नाहीत.\n\nदृश्य श्रेय / परवाने:\n1. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n2. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n3. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n4. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n\n#ARCSTUDIO91 #MarathiArchitecture #ArchitectureDesign #ClimateResponsiveDesign",
+      "thumbnail_offset_ms": 1000
+    },
+    {
+      "story_id": "story-05",
+      "headline_mr": "बदलांसाठी जागा ठेवा — हे अधिक सोयीचं कसं करता येईल?",
+      "status": "TECHNICAL_QC_PASSED_AUTO_PUBLISH_ELIGIBLE",
+      "asset_name": "reel-story-05.mp4",
+      "video_url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-08/reel-story-05.mp4",
+      "sha256": "a75d0af573e25a553fb9957aaab29b1e3854ca721893b3e0e772c4ff8b31df07",
+      "caption": "बदलांसाठी जागा ठेवा — हे अधिक सोयीचं कसं करता येईल?\nसामायिक कौटुंबिक जागा आणि शांत भाग यांचा समतोल साधणारे, बदलता येणाऱ्या खोल्यांचे घर. सामायिक जागा आणि शयनकक्षांमध्ये गोपनीयतेचा योग्य बदल ठेवा. भविष्यातील दुरुस्ती किंवा बदल सोपे व्हावेत म्हणून साधा आराखडा आणि स्टँडर्ड घटक वापरा. साहित्य निवडताना योग्य ठिकाणी बदलता येणारे नॉन-स्ट्रक्चरल पार्टिशन्स आणि स्टँडर्ड दरवाजाचे आकार यांचाही विचार करा. तुमच्या मते आधी कोणता बदल कराल?\n\nही दृश्ये ARCSTUDIO91 workflow ने तयार केलेली मूळ संकल्पनात्मक वास्तु-आकृत्या आहेत. त्या शैक्षणिक कल्पना स्पष्ट करण्यासाठी आहेत; पूर्ण झालेले प्रकल्प किंवा बांधकाम आराखडे नाहीत.\n\nदृश्य श्रेय / परवाने:\n1. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n2. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n3. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n4. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n\n#ARCSTUDIO91 #MarathiArchitecture #ArchitectureDesign #ClimateResponsiveDesign",
+      "thumbnail_offset_ms": 1000
+    },
+    {
+      "story_id": "story-06",
+      "headline_mr": "एकाग्रतेसाठी जागा ठेवा — हे अधिक सोयीचं कसं करता येईल?",
+      "status": "TECHNICAL_QC_PASSED_AUTO_PUBLISH_ELIGIBLE",
+      "asset_name": "reel-story-06.mp4",
+      "video_url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-08/reel-story-06.mp4",
+      "sha256": "adb8441966caf903e581b16bbfdf727e44cc2cc9883bef7ef4696d87635b4c3f",
+      "caption": "एकाग्रतेसाठी जागा ठेवा — हे अधिक सोयीचं कसं करता येईल?\nसामायिक कामापासून पूर्ण वेगळे न करता शांत एकाग्रतेच्या जागा देणारा कार्यालयीन आराखडा. दैनंदिन आवाज कमी करण्यासाठी अंतर, योग्य मऊ फिनिश आणि मांडणी वापरा. हलवता किंवा बदलता येतील असे मॉड्युलर स्क्रीन आणि फिटिंग्स निवडा. साहित्य निवडताना बदलता येणारे ध्वनी-नियंत्रक स्क्रीन आणि कमी झगमगाटाचे कामाचे दिवे यांचाही विचार करा. तुमच्या मते आधी कोणता बदल कराल?\n\nही दृश्ये ARCSTUDIO91 workflow ने तयार केलेली मूळ संकल्पनात्मक वास्तु-आकृत्या आहेत. त्या शैक्षणिक कल्पना स्पष्ट करण्यासाठी आहेत; पूर्ण झालेले प्रकल्प किंवा बांधकाम आराखडे नाहीत.\n\nदृश्य श्रेय / परवाने:\n1. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n2. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n3. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n4. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n\n#ARCSTUDIO91 #MarathiArchitecture #ArchitectureDesign #ClimateResponsiveDesign",
+      "thumbnail_offset_ms": 1000
+    },
+    {
+      "story_id": "story-07",
+      "headline_mr": "पावसासाठी जागा ठेवा — हे अधिक सोयीचं कसं करता येईल?",
+      "status": "TECHNICAL_QC_PASSED_AUTO_PUBLISH_ELIGIBLE",
+      "asset_name": "reel-story-07.mp4",
+      "video_url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-08/reel-story-07.mp4",
+      "sha256": "935f914cf8b9e77cdbd4128534ea935f6a382a17ca9e78ac463146be6fa8021a",
+      "caption": "पावसासाठी जागा ठेवा — हे अधिक सोयीचं कसं करता येईल?\nपाणी लगेच दूर ढकलण्याऐवजी लागवड केलेल्या भागातून त्याचा वेग कमी करून मार्गदर्शन करणारी सार्वजनिक जागा. थोडा वेळ बाहेर थांबणे सुखकर होण्यासाठी सावली आणि हिरवे कडे तयार करा. रेन गार्डन ठरवण्यापूर्वी माती, अतिरिक्त पाण्याचा मार्ग आणि स्थानिक निचरा तपासा. साहित्य निवडताना स्थानिक परिस्थितीला अनुरूप लागवड आणि योग्य ठिकाणी पाणी झिरपणारे पॅव्हिंग यांचाही विचार करा. तुमच्या मते आधी कोणता बदल कराल?\n\nही दृश्ये ARCSTUDIO91 workflow ने तयार केलेली मूळ संकल्पनात्मक वास्तु-आकृत्या आहेत. त्या शैक्षणिक कल्पना स्पष्ट करण्यासाठी आहेत; पूर्ण झालेले प्रकल्प किंवा बांधकाम आराखडे नाहीत.\n\nदृश्य श्रेय / परवाने:\n1. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n2. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n3. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n4. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n\n#ARCSTUDIO91 #MarathiArchitecture #ArchitectureDesign #ClimateResponsiveDesign",
+      "thumbnail_offset_ms": 1000
+    },
+    {
+      "story_id": "story-08",
+      "headline_mr": "प्रवेश अधिक सोपा करा — हे अधिक सोयीचं कसं करता येईल?",
+      "status": "TECHNICAL_QC_PASSED_AUTO_PUBLISH_ELIGIBLE",
+      "asset_name": "reel-story-08.mp4",
+      "video_url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-08/reel-story-08.mp4",
+      "sha256": "1ccbab5183c727fd8ee7978685a6d923bc52fe8dc6e1d1371db6ccba7fd854b3",
+      "caption": "प्रवेश अधिक सोपा करा — हे अधिक सोयीचं कसं करता येईल?\nरस्त्यापासून लिफ्टपर्यंतचा मार्ग सहज समजेल आणि वापरता येईल अशी अपार्टमेंट प्रवेशरचना. मार्ग मोकळा, आच्छादित आणि सहज समजेल असा ठेवा. तपासता व दुरुस्त करता येतील असे मजबूत उंबरठे आणि दरवाजांचे तपशील निवडा. साहित्य निवडताना न घसरणारा प्रवेश-मजला आणि बदलता येणारे दरवाजाचे हार्डवेअर यांचाही विचार करा. तुमच्या मते आधी कोणता बदल कराल?\n\nया व्हिडिओमध्ये मूळ संकल्पनात्मक आकृत्या आणि परवानाधारक संदर्भ छायाचित्रे एकत्र वापरली आहेत. ही दृश्ये शैक्षणिक अभ्यासासाठी आहेत; ती ARCSTUDIO91 चे पूर्ण झालेले प्रकल्प किंवा बांधकाम आराखडे नाहीत.\n\nदृश्य श्रेय / परवाने:\n1. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n2. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n3. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n4. minkymonkeymoo — CC BY 2.0 — https://www.flickr.com/photos/45614557@N00/339425433\n\n#ARCSTUDIO91 #MarathiArchitecture #ArchitectureDesign #ClimateResponsiveDesign",
+      "thumbnail_offset_ms": 1000
+    },
+    {
+      "story_id": "story-09",
+      "headline_mr": "जमिनीचा अनावश्यक कटाव टाळून रिसॉर्ट उभारता येईल का?",
+      "status": "TECHNICAL_QC_PASSED_AUTO_PUBLISH_ELIGIBLE",
+      "asset_name": "reel-story-09.mp4",
+      "video_url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-08/reel-story-09.mp4",
+      "sha256": "0ed4116636507139b7efaf807f92c23c96f101c5ea3615ece5ad48f0840a474c",
+      "caption": "जमिनीचा अनावश्यक कटाव टाळून रिसॉर्ट उभारता येईल का?\nजमिनीचा अनावश्यक कटाव टाळणारे कमी उंचीचे रिसॉर्ट. बाहेरील वाटांवर सावली आणि हिरवळ नियोजित करा. पायाभरणी आणि वाटांपासून पाणी दूर वाहील असे नियोजन करा. साहित्य निवडताना जागेला अनुरूप स्थानिक दगड आणि हवामान सहन करणारा बाह्य फिनिश यांचाही विचार करा. तुमच्या मते आधी कोणता बदल कराल?\n\nही दृश्ये ARCSTUDIO91 workflow ने तयार केलेली मूळ संकल्पनात्मक वास्तु-आकृत्या आहेत. त्या शैक्षणिक कल्पना स्पष्ट करण्यासाठी आहेत; पूर्ण झालेले प्रकल्प किंवा बांधकाम आराखडे नाहीत.\n\nदृश्य श्रेय / परवाने:\n1. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n2. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n3. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n4. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n\n#ARCSTUDIO91 #MarathiArchitecture #ArchitectureDesign #ClimateResponsiveDesign",
+      "thumbnail_offset_ms": 1000
+    }
+  ],
+  "carousel": {
+    "caption": "Pennsylvania मधील Fallingwater घर ओढ्यावर पुढे आलेल्या टेरेस आणि स्थानिक दगडामुळे परिसराशी घट्ट जोडलेले दिसते. घरात निसर्गाशी असा संबंध आवडेल का?\n\nप्रकल्प-संदर्भ: https://franklloydwright.org/site/fallingwater/\n\nया व्हिडिओतील दृश्ये Fallingwater च्या वर्णनावर आधारित ARCSTUDIO91 केस-स्टडी स्कीमॅटिक्स आहेत. ती प्रत्यक्ष प्रकल्पाची छायाचित्रे किंवा बांधकाम आराखडे नाहीत.\n\nदृश्य श्रेय / परवाने:\n1. ARCSTUDIO91 — Original ARCSTUDIO91 educational schematic — https://franklloydwright.org/site/fallingwater/ | Original schematic, not an actual project photograph or construction drawing\n2. ARCSTUDIO91 — Original ARCSTUDIO91 educational schematic — https://franklloydwright.org/site/fallingwater/ | Original schematic, not an actual project photograph or construction drawing\n3. ARCSTUDIO91 — Original ARCSTUDIO91 educational schematic — https://franklloydwright.org/site/fallingwater/ | Original schematic, not an actual project photograph or construction drawing\n4. ARCSTUDIO91 — Original ARCSTUDIO91 educational schematic — https://franklloydwright.org/site/fallingwater/ | Original schematic, not an actual project photograph or construction drawing\n\n#ARCSTUDIO91 #MarathiArchitecture #ArchitectureDesign #ClimateResponsiveDesign",
+    "images": [
+      {
+        "asset_name": "carousel-01.jpg",
+        "url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-08/carousel-01.jpg",
+        "sha256": "76174cf1e868ac14fc66a490cf5afdd4a3e9aeddc50d59b049cd073d47d39835"
+      },
+      {
+        "asset_name": "carousel-02.jpg",
+        "url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-08/carousel-02.jpg",
+        "sha256": "17fc2e508618534e26f96e490ae4bfe247a8405789f3691ec2b5a237a6e9ac82"
+      },
+      {
+        "asset_name": "carousel-03.jpg",
+        "url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-08/carousel-03.jpg",
+        "sha256": "5e48aea1e900df4e629e0ebb22bf1cbcd2d696f4ef71bb9a5d9eeede25d50525"
+      },
+      {
+        "asset_name": "carousel-04.jpg",
+        "url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-08/carousel-04.jpg",
+        "sha256": "3a5e5e1cfc550ad26a96a6fe7142493d1f3acf9b53b63c926119344f8ef31128"
+      }
+    ]
+  }
+}
