@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "brand": "ARCSTUDIO91",
+  "date": "2026-12-09",
+  "repository": "artclass11/arcstudio-ai",
+  "release_tag": "arcstudio91-daily-2026-12-09",
+  "status": "PUBLIC_ASSETS_VERIFIED",
+  "disclosure": "माहिती व शैक्षणिक संदर्भासाठी. फोटो Wikimedia Commons/Openverse वरील परवानाधारक संदर्भचित्रे आहेत; ते ARCSTUDIO91 चे पूर्ण झालेले प्रकल्प नाहीत.",
+  "visual_method": "HyperFrames HTML/GSAP motion design with openly licensed Wikimedia Commons/Openverse references or disclosed original architectural concept diagrams.",
+  "stories": [
+    {
+      "story_id": "story-01",
+      "headline_mr": "इमारतीच्या बाल्कनीवर जंगल उगवू शकतं?",
+      "status": "TECHNICAL_QC_PASSED_AUTO_PUBLISH_ELIGIBLE",
+      "asset_name": "reel-story-01.mp4",
+      "video_url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-09/reel-story-01.mp4",
+      "sha256": "b8ac39e707f7b09b9267f897c9523297503b71a811df83f1afa3ab0f13377fc0",
+      "caption": "मिलानमधील Bosco Verticale दाखवते की बाल्कनी आणि फसाडवर हिरवळ नियोजनपूर्वक आणता येते. मात्र पाणी, छाटणी आणि सुरक्षित देखभालही तितकीच महत्त्वाची. तुमच्या शहरात अशा बाल्कनी उपयोगी ठरतील का?\n\nप्रकल्प-संदर्भ: https://visitmilano.org/eng/sightseeing/historic-landmarks-and-buildings/bosco-verticale/\n\nया व्हिडिओतील दृश्ये Bosco Verticale च्या वास्तु-वैशिष्ट्यांवर आधारित ARCSTUDIO91 केस-स्टडी स्कीमॅटिक्स आहेत. ती प्रत्यक्ष प्रकल्पाची छायाचित्रे, मोजमाप आराखडे किंवा बांधकाम आराखडे नाहीत.\n\nदृश्य श्रेय / परवाने:\n1. ARCSTUDIO91 — Original ARCSTUDIO91 educational case-study schematic — https://visitmilano.org/eng/sightseeing/historic-landmarks-and-buildings/bosco-verticale/ | Original educational schematic, not an actual project photograph, measured drawing or construction detail\n2. ARCSTUDIO91 — Original ARCSTUDIO91 educational case-study schematic — https://visitmilano.org/eng/sightseeing/historic-landmarks-and-buildings/bosco-verticale/ | Original educational schematic, not an actual project photograph, measured drawing or construction detail\n3. ARCSTUDIO91 — Original ARCSTUDIO91 educational case-study schematic — https://visitmilano.org/eng/sightseeing/historic-landmarks-and-buildings/bosco-verticale/ | Original educational schematic, not an actual project photograph, measured drawing or construction detail\n4. ARCSTUDIO91 — Original ARCSTUDIO91 educational case-study schematic — https://visitmilano.org/eng/sightseeing/historic-landmarks-and-buildings/bosco-verticale/ | Original educational schematic, not an actual project photograph, measured drawing or construction detail\n\n#ARCSTUDIO91 #MarathiArchitecture #ArchitectureDesign #ClimateResponsiveDesign",
+      "thumbnail_offset_ms": 1000
+    },
+    {
+      "story_id": "story-02",
+      "headline_mr": "दुपारच्या उन्हाचा आधी विचार करा — हे अधिक सोयीचं कसं करता येईल?",
+      "status": "TECHNICAL_QC_PASSED_AUTO_PUBLISH_ELIGIBLE",
+      "asset_name": "reel-story-02.mp4",
+      "video_url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-09/reel-story-02.mp4",
+      "sha256": "c8fa8716b23c49c05ec16b76ac785cb80ddd2e8c2f9cc81e29d50383fe71744b",
+      "caption": "दुपारच्या उन्हाचा आधी विचार करा — हे अधिक सोयीचं कसं करता येईल?\nपश्चिमेकडील सूर्यप्रकाश मुख्य खोल्यांपर्यंत पोहोचण्याआधी अडवणारा घराचा आराखडा. शक्य असल्यास उष्ण बाजूला साठवण, जिना किंवा सावलीची ओसरी ठेवा. सुरक्षितपणे तपासता व दुरुस्त करता येतील असे बाह्य तपशील निवडा. साहित्य निवडताना सूर्याच्या दिशेला अनुरूप बाह्य सावली आणि जागेला अनुरूप बांधकाम साहित्य यांचाही विचार करा. तुमच्या मते आधी कोणता बदल कराल?\n\nया व्हिडिओमध्ये मूळ संकल्पनात्मक आकृत्या आणि परवानाधारक संदर्भ छायाचित्रे एकत्र वापरली आहेत. ही दृश्ये शैक्षणिक अभ्यासासाठी आहेत; ती ARCSTUDIO91 चे पूर्ण झालेले प्रकल्प किंवा बांधकाम आराखडे नाहीत.\n\nदृश्य श्रेय / परवाने:\n1. Jeremy Levine Design — CC BY 2.0 — https://www.flickr.com/photos/25186605@N04/3990492123\n2. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n3. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n4. Byzantine Institute staff — CC0 1.0 — https://commons.wikimedia.org/w/index.php?curid=89014366\n\n#ARCSTUDIO91 #MarathiArchitecture #ArchitectureDesign #ClimateResponsiveDesign",
+      "thumbnail_offset_ms": 1000
+    },
+    {
+      "story_id": "story-03",
+      "headline_mr": "पहिल्यांदा येणाऱ्याला प्रवेश सहज सापडेल का?",
+      "status": "TECHNICAL_QC_PASSED_AUTO_PUBLISH_ELIGIBLE",
+      "asset_name": "reel-story-03.mp4",
+      "video_url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-09/reel-story-03.mp4",
+      "sha256": "14a96ce18bcbb50f2b4a147c973581b81b265dc880773406829a16331c65adec",
+      "caption": "पहिल्यांदा येणाऱ्याला प्रवेश सहज सापडेल का?\nस्पष्ट प्रवेश, अडथळारहित मार्ग आणि शांत प्रतीक्षा-जागा असलेले दवाखाना डिझाइन. प्रवेशापासून रिसेप्शनपर्यंत एक स्पष्ट मार्ग ठेवा. स्वच्छ आणि दुरुस्त करता येतील असे पृष्ठभाग निवडा. साहित्य निवडताना योग्य घसरण-प्रतिरोध असलेला मजला आणि सहज स्वच्छ होणारा भिंत-फिनिश यांचाही विचार करा. तुमच्या मते आधी कोणता बदल कराल?\n\nया व्हिडिओमध्ये मूळ संकल्पनात्मक आकृत्या आणि परवानाधारक संदर्भ छायाचित्रे एकत्र वापरली आहेत. ही दृश्ये शैक्षणिक अभ्यासासाठी आहेत; ती ARCSTUDIO91 चे पूर्ण झालेले प्रकल्प किंवा बांधकाम आराखडे नाहीत.\n\nदृश्य श्रेय / परवाने:\n1. ell brown — CC BY 2.0 — https://www.flickr.com/photos/39415781@N06/5614464900\n2. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n3. Queensland State Archives — Public Domain Mark 1.0 — https://www.flickr.com/photos/60455048@N02/35729588230\n4. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n\n#ARCSTUDIO91 #MarathiArchitecture #ArchitectureDesign #ClimateResponsiveDesign",
+      "thumbnail_offset_ms": 1000
+    },
+    {
+      "story_id": "story-04",
+      "headline_mr": "आजचं दुकान उद्या ऑफिस बनू शकतं का?",
+      "status": "TECHNICAL_QC_PASSED_AUTO_PUBLISH_ELIGIBLE",
+      "asset_name": "reel-story-04.mp4",
+      "video_url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-09/reel-story-04.mp4",
+      "sha256": "855d1f5068249f99aaa8ec8f6f0e799ee16d3866cb4ce30936124674f41de6b2",
+      "caption": "आजचं दुकान उद्या ऑफिस बनू शकतं का?\nबदलता तळमजला आणि सोपी देखभाल असलेली मिश्र-वापर इमारत. पार्टिशन्स कायमस्वरूपी करण्याआधी भविष्यातील बदलांचा विचार करा. सेवा-देखभालीचा मार्ग दैनंदिन हालचालीपासून वेगळा ठेवा. साहित्य निवडताना मॉड्युलर व दुरुस्त होणारे पार्टिशन्स आणि स्टँडर्ड आकाराचे दरवाजे व फिटिंग्स यांचाही विचार करा. तुमच्या मते आधी कोणता बदल कराल?\n\nया व्हिडिओमध्ये मूळ संकल्पनात्मक आकृत्या आणि परवानाधारक संदर्भ छायाचित्रे एकत्र वापरली आहेत. ही दृश्ये शैक्षणिक अभ्यासासाठी आहेत; ती ARCSTUDIO91 चे पूर्ण झालेले प्रकल्प किंवा बांधकाम आराखडे नाहीत.\n\nदृश्य श्रेय / परवाने:\n1. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n2. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n3. ell brown — CC BY 2.0 — https://www.flickr.com/photos/39415781@N06/8117156548\n4. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n\n#ARCSTUDIO91 #MarathiArchitecture #ArchitectureDesign #ClimateResponsiveDesign",
+      "thumbnail_offset_ms": 1000
+    },
+    {
+      "story_id": "story-05",
+      "headline_mr": "महत्त्वाचे भाग कोरडे ठेवा — हे अधिक सोयीचं कसं करता येईल?",
+      "status": "TECHNICAL_QC_PASSED_AUTO_PUBLISH_ELIGIBLE",
+      "asset_name": "reel-story-05.mp4",
+      "video_url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-09/reel-story-05.mp4",
+      "sha256": "fb40d3b9ddcf3af0b9de048a86118a30e2257ca036f1c5f086df6bfd7b2d5905",
+      "caption": "महत्त्वाचे भाग कोरडे ठेवा — हे अधिक सोयीचं कसं करता येईल?\nपाण्याच्या संभाव्य प्रवाहापासून महत्त्वाच्या सेवांना दूर ठेवणारी जागेनुसार घराची कल्पना. मजल्याची उंची ठरवण्याआधी जागेचा निचरा समजून घ्या. पूराची पातळी अंदाजाने ठरवू नका; स्थानिक धोका-माहिती आणि अभियंत्याचा सल्ला घ्या. साहित्य निवडताना पाण्याच्या संपर्काला अनुरूप तळमजल्याचा फिनिश आणि संरक्षित विद्युत सेवा-जागा यांचाही विचार करा. तुमच्या मते आधी कोणता बदल कराल?\n\nया व्हिडिओमध्ये मूळ संकल्पनात्मक आकृत्या आणि परवानाधारक संदर्भ छायाचित्रे एकत्र वापरली आहेत. ही दृश्ये शैक्षणिक अभ्यासासाठी आहेत; ती ARCSTUDIO91 चे पूर्ण झालेले प्रकल्प किंवा बांधकाम आराखडे नाहीत.\n\nदृश्य श्रेय / परवाने:\n1. DFID - UK Department for International Development — CC BY 2.0 — https://www.flickr.com/photos/14214150@N02/5951471502\n2. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n3. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n4. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n\n#ARCSTUDIO91 #MarathiArchitecture #ArchitectureDesign #ClimateResponsiveDesign",
+      "thumbnail_offset_ms": 1000
+    },
+    {
+      "story_id": "story-06",
+      "headline_mr": "वैशिष्ट्य जपा. मूळ समस्या सोडवा — हे अधिक सोयीचं कसं करता येईल?",
+      "status": "TECHNICAL_QC_PASSED_AUTO_PUBLISH_ELIGIBLE",
+      "asset_name": "reel-story-06.mp4",
+      "video_url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-09/reel-story-06.mp4",
+      "sha256": "4e61da01b5226cb28b765be198a986d0e780a1e789d0636dafb6ca6ac31ef4b3",
+      "caption": "वैशिष्ट्य जपा. मूळ समस्या सोडवा — हे अधिक सोयीचं कसं करता येईल?\nविद्यमान बांधकाम जपत पाणी आणि आरामाच्या समस्या सोडवणारे गेस्टहाऊस नूतनीकरण. ऊर्जा-जास्त वापरणाऱ्या प्रणाली आधी सावली आणि वायुवीजन सुधारा. तज्ज्ञ तपासणीनंतर जुन्या पृष्ठभागाशी सुसंगत दुरुस्ती साहित्य निवडा. साहित्य निवडताना सुसंगत दुरुस्ती मोर्टार आणि दुरुस्त करता येणारे लाकूड किंवा धातूचे जॉइनरी यांचाही विचार करा. तुमच्या मते आधी कोणता बदल कराल?\n\nया व्हिडिओमध्ये मूळ संकल्पनात्मक आकृत्या आणि परवानाधारक संदर्भ छायाचित्रे एकत्र वापरली आहेत. ही दृश्ये शैक्षणिक अभ्यासासाठी आहेत; ती ARCSTUDIO91 चे पूर्ण झालेले प्रकल्प किंवा बांधकाम आराखडे नाहीत.\n\nदृश्य श्रेय / परवाने:\n1. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n2. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n3. Sydney Heritage — CC BY 2.0 — https://www.flickr.com/photos/72079496@N04/6845821675\n4. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n\n#ARCSTUDIO91 #MarathiArchitecture #ArchitectureDesign #ClimateResponsiveDesign",
+      "thumbnail_offset_ms": 1000
+    },
+    {
+      "story_id": "story-07",
+      "headline_mr": "पुढचा मार्ग स्पष्ट ठेवा — हे अधिक सोयीचं कसं करता येईल?",
+      "status": "TECHNICAL_QC_PASSED_AUTO_PUBLISH_ELIGIBLE",
+      "asset_name": "reel-story-07.mp4",
+      "video_url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-09/reel-story-07.mp4",
+      "sha256": "3568f54b84ab30124eb17523b7e7a451ec0e811acba43f235771af3d9da43d0d",
+      "caption": "पुढचा मार्ग स्पष्ट ठेवा — हे अधिक सोयीचं कसं करता येईल?\nपहिल्यांदा येणाऱ्या व्यक्तीलाही वारंवार विचारावे लागू नये अशी सार्वजनिक आतील जागेची मांडणी. गोंधळ कमी करण्यासाठी स्पष्ट दृश्यरेषा, एकसारखे फलक आणि दिसणारी गंतव्ये ठेवा. वापरकर्त्यांना वाचता येतील आणि सहज बदलता येतील असे फलक योग्य ठिकाणी ठेवा. साहित्य निवडताना सहज वाचता येणारे उच्च-कॉन्ट्रास्ट फलक आणि बदलता येणारे साइन पॅनेल यांचाही विचार करा. तुमच्या मते आधी कोणता बदल कराल?\n\nही दृश्ये ARCSTUDIO91 workflow ने तयार केलेली मूळ संकल्पनात्मक वास्तु-आकृत्या आहेत. त्या शैक्षणिक कल्पना स्पष्ट करण्यासाठी आहेत; पूर्ण झालेले प्रकल्प किंवा बांधकाम आराखडे नाहीत.\n\nदृश्य श्रेय / परवाने:\n1. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n2. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n3. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n4. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n\n#ARCSTUDIO91 #MarathiArchitecture #ArchitectureDesign #ClimateResponsiveDesign",
+      "thumbnail_offset_ms": 1000
+    },
+    {
+      "story_id": "story-08",
+      "headline_mr": "ऑफिसमध्ये उजेड हवा, पण झगमगाट नको—हे कसं जमेल?",
+      "status": "TECHNICAL_QC_PASSED_AUTO_PUBLISH_ELIGIBLE",
+      "asset_name": "reel-story-08.mp4",
+      "video_url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-09/reel-story-08.mp4",
+      "sha256": "a71020c77980c6ad07332202e61d2b1711c9ba0c89e9a9853bf0a2c51255f7af",
+      "caption": "ऑफिसमध्ये उजेड हवा, पण झगमगाट नको—हे कसं जमेल?\nनैसर्गिक प्रकाश, कमी झगमगाट आणि सोपी सेवा-रचना असलेले कार्यालय. डोळ्यांना झगमगाट न होता नैसर्गिक प्रकाश येऊ द्या. पाईप, वायरिंग आणि फिल्टर सहज तपासता येतील असे ठेवा. साहित्य निवडताना टिकाऊ स्थानिक भिंत-फिनिश आणि सूर्याच्या दिशेनुसार सावलीची रचना यांचाही विचार करा. तुमच्या मते आधी कोणता बदल कराल?\n\nया व्हिडिओमध्ये मूळ संकल्पनात्मक आकृत्या आणि परवानाधारक संदर्भ छायाचित्रे एकत्र वापरली आहेत. ही दृश्ये शैक्षणिक अभ्यासासाठी आहेत; ती ARCSTUDIO91 चे पूर्ण झालेले प्रकल्प किंवा बांधकाम आराखडे नाहीत.\n\nदृश्य श्रेय / परवाने:\n1. The City of Toronto — CC BY 2.0 — https://www.flickr.com/photos/34608255@N08/10056357944\n2. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n3. Verne Ho — CC0 1.0 — https://stocksnap.io/photo/office-building-7HRFNYC7GU\n4. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n\n#ARCSTUDIO91 #MarathiArchitecture #ArchitectureDesign #ClimateResponsiveDesign",
+      "thumbnail_offset_ms": 1000
+    },
+    {
+      "story_id": "story-09",
+      "headline_mr": "दुरुस्तीची सोय आधी ठरवा — हे अधिक सोयीचं कसं करता येईल?",
+      "status": "TECHNICAL_QC_PASSED_AUTO_PUBLISH_ELIGIBLE",
+      "asset_name": "reel-story-09.mp4",
+      "video_url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-09/reel-story-09.mp4",
+      "sha256": "b00f5db81c9d62ad7fce7aa9bf7f813ef878501be6996754f0116b552edfb632",
+      "caption": "दुरुस्तीची सोय आधी ठरवा — हे अधिक सोयीचं कसं करता येईल?\nबाह्य भागांची तपासणी आणि देखभाल सुरक्षितपणे कशी होईल हे आधी विचारणारा फसाड डिझाइन आढावा. इमारतीचे हवामान आणि दिशा लक्षात घेऊन सावली व उघड्या जागा ठरवा. बाह्य घटकांसाठी सुरक्षित व्यावसायिक प्रवेश आणि बदलण्याची पद्धत ठरवा. साहित्य निवडताना नोंदवलेली बाह्य फिनिश प्रणाली आणि बदलता येणारे सीलंट व हार्डवेअर यांचाही विचार करा. तुमच्या मते आधी कोणता बदल कराल?\n\nया व्हिडिओमध्ये मूळ संकल्पनात्मक आकृत्या आणि परवानाधारक संदर्भ छायाचित्रे एकत्र वापरली आहेत. ही दृश्ये शैक्षणिक अभ्यासासाठी आहेत; ती ARCSTUDIO91 चे पूर्ण झालेले प्रकल्प किंवा बांधकाम आराखडे नाहीत.\n\nदृश्य श्रेय / परवाने:\n1. w_lemay — CC BY-SA 2.0 — https://www.flickr.com/photos/59081381@N03/54478996342\n2. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n3. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n4. ARCSTUDIO91 — Original ARCSTUDIO91 concept illustration — Original educational concept diagram created by the ARCSTUDIO91 workflow; not a built project or construction drawing\n\n#ARCSTUDIO91 #MarathiArchitecture #ArchitectureDesign #ClimateResponsiveDesign",
+      "thumbnail_offset_ms": 1000
+    }
+  ],
+  "carousel": {
+    "caption": "मिलानमधील Bosco Verticale दाखवते की बाल्कनी आणि फसाडवर हिरवळ नियोजनपूर्वक आणता येते. मात्र पाणी, छाटणी आणि सुरक्षित देखभालही तितकीच महत्त्वाची. तुमच्या शहरात अशा बाल्कनी उपयोगी ठरतील का?\n\nप्रकल्प-संदर्भ: https://visitmilano.org/eng/sightseeing/historic-landmarks-and-buildings/bosco-verticale/\n\nया व्हिडिओतील दृश्ये Bosco Verticale च्या वास्तु-वैशिष्ट्यांवर आधारित ARCSTUDIO91 केस-स्टडी स्कीमॅटिक्स आहेत. ती प्रत्यक्ष प्रकल्पाची छायाचित्रे, मोजमाप आराखडे किंवा बांधकाम आराखडे नाहीत.\n\nदृश्य श्रेय / परवाने:\n1. ARCSTUDIO91 — Original ARCSTUDIO91 educational case-study schematic — https://visitmilano.org/eng/sightseeing/historic-landmarks-and-buildings/bosco-verticale/ | Original educational schematic, not an actual project photograph, measured drawing or construction detail\n2. ARCSTUDIO91 — Original ARCSTUDIO91 educational case-study schematic — https://visitmilano.org/eng/sightseeing/historic-landmarks-and-buildings/bosco-verticale/ | Original educational schematic, not an actual project photograph, measured drawing or construction detail\n3. ARCSTUDIO91 — Original ARCSTUDIO91 educational case-study schematic — https://visitmilano.org/eng/sightseeing/historic-landmarks-and-buildings/bosco-verticale/ | Original educational schematic, not an actual project photograph, measured drawing or construction detail\n4. ARCSTUDIO91 — Original ARCSTUDIO91 educational case-study schematic — https://visitmilano.org/eng/sightseeing/historic-landmarks-and-buildings/bosco-verticale/ | Original educational schematic, not an actual project photograph, measured drawing or construction detail\n\n#ARCSTUDIO91 #MarathiArchitecture #ArchitectureDesign #ClimateResponsiveDesign",
+    "images": [
+      {
+        "asset_name": "carousel-01.jpg",
+        "url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-09/carousel-01.jpg",
+        "sha256": "80ddfbdf6bb6fbb133921cc63850b4cb9b04528ae9e9733db398a7e21cd9b0c2"
+      },
+      {
+        "asset_name": "carousel-02.jpg",
+        "url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-09/carousel-02.jpg",
+        "sha256": "c79b5bcca8b0f0560dab2b447e8c70fadde2d15b984d8ec258a42243fd065856"
+      },
+      {
+        "asset_name": "carousel-03.jpg",
+        "url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-09/carousel-03.jpg",
+        "sha256": "f774e08a363d1e8021200bfab9950da390bef5c19939e242fb0400052a7f00e4"
+      },
+      {
+        "asset_name": "carousel-04.jpg",
+        "url": "https://raw.githubusercontent.com/artclass11/arcstudio-ai/main/daily-content/2026-12-09/carousel-04.jpg",
+        "sha256": "e2744589a6c203b13736b988ab4888efbc4449a64782003ab065d66e54e1d708"
+      }
+    ]
+  }
+}
